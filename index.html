@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tyla × Tangem — A POP Drop Concept</title>
+    <meta
+      name="description"
+      content="Live concept prototype for the Tyla × Tangem A POP drop landing page."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Tyla Tangem landing">
+        <span class="brand-mark">t</span>
+        <span>Tangem</span>
+        <span class="brand-x">×</span>
+        <span>TYLA</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#drop">The drop</a>
+        <a href="#set">The set</a>
+        <a href="#inside">Inside</a>
+        <a href="#tangem">Tangem</a>
+      </nav>
+      <a class="header-cta" href="#preorder">Pre-order</a>
+    </header>
+
+    <main id="top">
+      <section class="hero section" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">TYLA × TANGEM</p>
+          <h1 id="hero-title">A limited Tangem drop for Tyla’s A POP era.</h1>
+          <p class="lead">
+            Custom Tangem cards and a limited merch box inspired by Tyla’s new album.
+            Built like a fan artifact. Powered by a real Tangem wallet.
+          </p>
+          <div class="cta-row">
+            <a class="button primary" href="#preorder">Pre-order the drop</a>
+            <a class="button secondary" href="#set">See the set</a>
+          </div>
+          <div class="signal-row" aria-label="Draft product notes">
+            <span>Limited edition</span>
+            <span>Paid pre-order</span>
+            <span>Ships later</span>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Editorial card portrait">
+          <img src="./assets/card-portrait.jpg" alt="Tyla inspired portrait holding an A POP Tangem card" />
+          <div class="hero-sticker sticker-one">A*POP</div>
+          <div class="hero-sticker sticker-two">3 cards</div>
+        </div>
+
+        <div class="marquee" aria-hidden="true">
+          <span>A POP × TANGEM × TYLA × LIMITED DROP × </span>
+          <span>A POP × TANGEM × TYLA × LIMITED DROP × </span>
+        </div>
+      </section>
+
+      <section class="drop-intro section" id="drop" aria-labelledby="drop-title">
+        <div class="section-kicker">THE DROP</div>
+        <div class="drop-grid">
+          <h2 id="drop-title">A physical collectible with Tangem inside.</h2>
+          <p>
+            Created around Tyla’s new album, this release brings together custom
+            Tangem cards, A POP-inspired visuals, and merch made to be carried,
+            worn, and kept.
+          </p>
+          <div class="drop-note">
+            <span>Album launch energy</span>
+            <span>Custom wallet cards</span>
+            <span>Collector’s box</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="sku-section section" aria-labelledby="sku-title">
+        <div class="section-heading">
+          <p class="eyebrow">CHOOSE YOUR DROP</p>
+          <h2 id="sku-title">Two ways to own it.</h2>
+          <p>
+            Keep it simple with the custom 3-card set, or go for the full box with
+            selected merch. Same Tangem wallet experience, different ways to collect it.
+          </p>
+        </div>
+
+        <div class="sku-cards">
+          <article class="sku-card">
+            <div class="sku-image cards-only"></div>
+            <div class="sku-body">
+              <p class="label">Cards only</p>
+              <h3>Tyla × Tangem 3-card set</h3>
+              <p>Three custom Tangem cards with A POP-inspired artwork.</p>
+              <ul>
+                <li>3 Tangem cards</li>
+                <li>Works with Tangem app</li>
+                <li>No batteries or cables</li>
+              </ul>
+              <div class="price-row"><span>Price TBC</span><a href="#preorder">Pre-order cards</a></div>
+            </div>
+          </article>
+
+          <article class="sku-card featured">
+            <div class="sku-image full-box"></div>
+            <div class="sku-body">
+              <p class="label">Full box</p>
+              <h3>Cards + merch box</h3>
+              <p>The full limited set: cards, collector’s box, and selected merch.</p>
+              <ul>
+                <li>3 custom Tangem cards</li>
+                <li>Limited merch items</li>
+                <li>Collector’s box</li>
+              </ul>
+              <div class="price-row"><span>Draft: ~$200</span><a href="#preorder">Pre-order box</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="set-showcase section" id="set" aria-labelledby="set-title">
+        <div class="set-copy">
+          <p class="eyebrow">THE SET</p>
+          <h2 id="set-title">One drop. Two views.</h2>
+          <p>
+            Switch between the full collector’s box and the cards-only set. This block
+            is the big product moment before the detailed item витрина.
+          </p>
+          <div class="toggle" role="tablist" aria-label="Set view selector">
+            <button class="toggle-button active" type="button" data-view="box" role="tab" aria-selected="true">
+              Full box
+            </button>
+            <button class="toggle-button" type="button" data-view="cards" role="tab" aria-selected="false">
+              Cards only
+            </button>
+          </div>
+        </div>
+
+        <div class="set-stage" data-current="box">
+          <div class="set-panel active" id="panel-box" data-panel="box">
+            <div class="box-object" aria-hidden="true">
+              <div class="box-lid">Tangem Wallet</div>
+              <div class="box-tray">
+                <span class="card card-a">TYLA</span>
+                <span class="card card-b">A POP</span>
+                <span class="merch-pill">charms</span>
+                <span class="merch-pill second">tote</span>
+              </div>
+            </div>
+            <div class="panel-meta">
+              <p class="label">Full box</p>
+              <h3>Cards, merch, and a collector’s box.</h3>
+              <p>Draft: ~$200 · ships in 1–2 months · limited edition</p>
+            </div>
+          </div>
+
+          <div class="set-panel" id="panel-cards" data-panel="cards">
+            <img src="./assets/cards-hand-fan.jpg" alt="Hand holding custom Tyla Tangem cards" />
+            <div class="panel-meta">
+              <p class="label">Cards only</p>
+              <h3>A 3-card Tangem wallet set.</h3>
+              <p>Price TBC · custom Tyla × Tangem artwork · no user design choice</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="inside section" id="inside" aria-labelledby="inside-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">INSIDE THE BOX</p>
+          <h2 id="inside-title">Cards, merch, and A POP details.</h2>
+          <p>
+            Final item list is still TBC. For concept, this shows the full merch
+            direction from the current references.
+          </p>
+        </div>
+
+        <div class="item-grid">
+          <article class="item-card large">
+            <span class="item-number">01</span>
+            <h3>Custom Tangem cards</h3>
+            <p>Three wallet cards with Tyla × Tangem artwork. Tap with your phone to use them through the Tangem app.</p>
+          </article>
+          <article class="item-card acid">
+            <span class="item-number">02</span>
+            <h3>Collector’s box</h3>
+            <p>A custom box built to hold the cards and selected merch pieces together.</p>
+          </article>
+          <article class="item-card image-card">
+            <img src="./assets/tote-bag-lifestyle.jpg" alt="A POP tote bag lifestyle visualization" />
+            <h3>A POP tote</h3>
+          </article>
+          <article class="item-card">
+            <span class="item-number">04</span>
+            <h3>Phone charm</h3>
+            <p>A small accessory moment for the phone you use with Tangem.</p>
+          </article>
+          <article class="item-card">
+            <span class="item-number">05</span>
+            <h3>PVC hat</h3>
+            <p>A translucent statement piece with Tyla × Tangem branding.</p>
+          </article>
+          <article class="item-card">
+            <span class="item-number">06</span>
+            <h3>Sticker pack + extras</h3>
+            <p>Posters, stickers, socks, and other pieces are still being confirmed.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="editorial section" aria-labelledby="editorial-title">
+        <div class="editorial-copy">
+          <p class="eyebrow">MERCH MOMENTS</p>
+          <h2 id="editorial-title">Made to be carried, worn, and seen.</h2>
+          <p>
+            The visual layer should feel like a pop editorial: hands, nails, accessories,
+            halftone texture, and product moments that move.
+          </p>
+        </div>
+        <div class="editorial-strip" aria-label="Merch visualization references">
+          <figure><img src="./assets/hat-portrait-hands.jpg" alt="PVC hat portrait" /><figcaption>PVC hat</figcaption></figure>
+          <figure><img src="./assets/phone-charm-lifestyle.jpg" alt="Phone charm lifestyle visual" /><figcaption>Phone charm</figcaption></figure>
+          <figure><img src="./assets/tote-bag-lifestyle.jpg" alt="Tote bag lifestyle visual" /><figcaption>A POP tote</figcaption></figure>
+          <figure><img src="./assets/cards-hand-fan.jpg" alt="Cards in hand" /><figcaption>Cards in hand</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="tangem section" id="tangem" aria-labelledby="tangem-title">
+        <div class="tangem-card">
+          <p class="eyebrow">WHAT IS TANGEM?</p>
+          <h2 id="tangem-title">A wallet card for your digital assets.</h2>
+          <p>
+            Tangem is a physical hardware wallet you use with your phone. No batteries,
+            no cables, no complicated setup.
+          </p>
+        </div>
+        <div class="feature-stack">
+          <article>
+            <span>01</span>
+            <h3>Tap with your phone</h3>
+            <p>Use the Tangem app and tap your card when you need to access your wallet.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Three cards. One wallet.</h3>
+            <p>The cards link to the same wallet, giving you a simple backup setup.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>You hold the keys</h3>
+            <p>Tangem is non-custodial. The collectible part is limited; the wallet is real Tangem.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="preorder section" id="preorder" aria-labelledby="preorder-title">
+        <div>
+          <p class="eyebrow">PRE-ORDER</p>
+          <h2 id="preorder-title">Reserve the Tyla × Tangem drop.</h2>
+          <p>
+            Pre-order is expected to be paid upfront. Your order ships later once
+            production is ready. Final delivery dates and supported countries are TBC.
+          </p>
+        </div>
+        <div class="checkout-card">
+          <div class="counter">
+            <span>Draft limit</span>
+            <strong>500 sets</strong>
+          </div>
+          <div class="checkout-row">
+            <span>Full box</span>
+            <strong>~$200</strong>
+          </div>
+          <div class="checkout-row muted">
+            <span>Ships</span>
+            <strong>1–2 months</strong>
+          </div>
+          <a class="button primary wide" href="mailto:project-owner@example.com?subject=Tyla%20Tangem%20drop%20concept">Pre-order CTA placeholder</a>
+          <p class="tiny">Draft copy. Price, shipping, countries, taxes, and returns need approval.</p>
+        </div>
+      </section>
+
+      <section class="faq section" aria-labelledby="faq-title">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">Questions before checkout.</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Is this merch or a Tangem wallet?</summary>
+            <p>Both. The drop includes collectible Tyla × Tangem items, and the cards are real Tangem wallet cards.</p>
+          </details>
+          <details>
+            <summary>How does pre-order work?</summary>
+            <p>Pre-order is expected to be paid upfront. Your order ships later once production is ready.</p>
+          </details>
+          <details>
+            <summary>Can I buy only the cards?</summary>
+            <p>That is the current plan. Final SKU details will be confirmed before launch.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Tangem × TYLA concept prototype</span>
+      <span>Draft · not approved copy · 2026</span>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
